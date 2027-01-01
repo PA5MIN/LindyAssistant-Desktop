@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 321" width="1000" height="321" role="img" aria-labelledby="read-title read-desc">
+<title id="read-title">完整 read 的四个关键字段</title>
+<desc id="read-desc">scope_state 为 core，completeness 为 complete。保存时取 fingerprint，核实 expanded 中的判断和例外。</desc>
+<g font-family="Arial, STHeiti, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1000" height="321" rx="8" fill="#f1f6f7"/>
+<rect x="0" y="0" width="565" height="321" rx="8" fill="#102d43"/>
+<rect x="0" y="0" width="565" height="54" rx="8" fill="#1b3b52"/>
+<rect x="0" y="44" width="565" height="10" rx="0" fill="#1b3b52"/>
+<g transform="translate(23 12) scale(0.8)">
+<path d="M1 4H35V32H1ZM1 11H35M7 17L13 22L7 27M18 27H28" stroke="#a4e5d7" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="70" y="36" font-size="21" font-weight="500" fill="#edf7f7" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">read  ·  JSON</text>
+<text x="32" y="102" font-size="23" font-weight="500" fill="#e4effa" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">"scope_state": "core",</text>
+<path d="M500 93L617 93" stroke="#55ad9c" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="500" cy="93" r="4.1" fill="#55ad9c"/>
+<circle cx="617" cy="93" r="4.1" fill="#55ad9c"/>
+<text x="643" y="102" font-size="26" font-weight="700" fill="#132d44" text-anchor="start">权限允许提炼</text>
+<text x="32" y="162" font-size="23" font-weight="500" fill="#e4effa" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">"completeness": "complete",</text>
+<path d="M500 153L617 153" stroke="#55ad9c" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="500" cy="153" r="4.1" fill="#55ad9c"/>
+<circle cx="617" cy="153" r="4.1" fill="#55ad9c"/>
+<text x="643" y="162" font-size="26" font-weight="700" fill="#132d44" text-anchor="start">本页已完整展开</text>
+<rect x="18" y="191" width="467" height="46" rx="5" fill="#28536a"/>
+<text x="32" y="222" font-size="23" font-weight="700" fill="#f9d099" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">"fingerprint": "&lt;FP&gt;",</text>
+<path d="M500 213L617 213" stroke="#d79842" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="500" cy="213" r="4.1" fill="#d79842"/>
+<circle cx="617" cy="213" r="4.1" fill="#d79842"/>
+<text x="643" y="222" font-size="26" font-weight="700" fill="#985316" text-anchor="start">下一步用这个指纹</text>
+<text x="32" y="282" font-size="23" font-weight="500" fill="#e4effa" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">"expanded": "…见干见湿…"</text>
+<path d="M500 273L617 273" stroke="#55ad9c" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="500" cy="273" r="4.1" fill="#55ad9c"/>
+<circle cx="617" cy="273" r="4.1" fill="#55ad9c"/>
+<text x="643" y="282" font-size="26" font-weight="700" fill="#132d44" text-anchor="start">核对原句与例外</text>
+</g>
+</svg>

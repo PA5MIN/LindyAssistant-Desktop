@@ -1,0 +1,55 @@
+"use strict";
+const paths = {
+  atlas: "M6 8l5 4 7-7m-7 7 6 6M7 8a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0m7 5a2.7 2.7 0 1 0-5.4 0 2.7 2.7 0 1 0 5.4 0M21 5a2.3 2.3 0 1 0-4.6 0A2.3 2.3 0 1 0 21 5m0 14a2.5 2.5 0 1 0-5 0 2.5 2.5 0 1 0 5 0",
+  library: "M4 4v16m5-16v16m4-15 4-1 4 15-4 1z",
+  inbox: "M3 14 6 5h12l3 9v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 14h5l1.5 2h5l1.5-2h5",
+  timeline: "M3 11a9 9 0 1 1 2 7M3 5v6h5m4-4v6l4 2",
+  settings: "M10 3h4l.6 2.1 2 .9 2-.9L21.5 9 20 10.7v2.6l1.5 1.7-2.8 3.9-2.1-.9-2 .9L14 21h-4l-.6-2.1-2-.9-2.1.9L2.5 15 4 13.3v-2.6L2.5 9l2.8-3.9 2.1.9 2-.9z M15.4 12a3.4 3.4 0 1 0-6.8 0 3.4 3.4 0 0 0 6.8 0",
+  source: "M5 4a2 2 0 0 1 2-2h7l5 5v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2zM14 2v6h5M9 12h6m-6 4h5",
+  sources: "M3 6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 10h18",
+  agents: "M8 6V3m8 3V3M5 8h14v3a7 7 0 0 1-14 0zM12 18v4M3 8h18",
+  help: "M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M9 9a3 3 0 1 1 5 2.3C12.6 12.2 12 12.4 12 14m0 3h.01",
+  local: "M3 5h18v12H3zM8 21h8m-4-4v4",
+  search: "M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0M16 16l5 5",
+  new: "M12 5v14M5 12h14", minus: "M5 12h14",
+  x: "m6 6 12 12M6 18 18 6", check: "m4 12 5 5L20 6", chevrons: "m7 9 5-5 5 5m-10 6 5 5 5-5",
+  down: "m6 9 6 6 6-6", left: "m15 6-6 6 6 6", right: "m9 6 6 6-6 6",
+  arrow: "M4 12h16m-6-6 6 6-6 6", back: "M20 12H4m6-6-6 6 6 6", open: "M6 18 18 6M7 6h11v11",
+  panel: "M5 4h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V6q0-2 2-2ZM15 4v16",
+  sidebar: "M5 4h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V6q0-2 2-2ZM9 4v16",
+  sparkle: "M12 2q.9 9.1 10 10-9.1.9-10 10-.9-9.1-10-10Q11.1 11.1 12 2z",
+  edit: "M4 16 16 4a2 2 0 0 1 3 0l1.2 1.2a2 2 0 0 1 0 3L8 20l-5 1zM14 6l4 4",
+  correct: "m5 8 4-4M5 8l4 4M5 8h9a6 6 0 1 1 0 12H9",
+  reject: "M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10l.3 7m3.7-7-.3 7",
+  more: "M5 12h.01M12 12h.01M19 12h.01",
+  filter: "M3 6h18M6 12h12m-9 6h6",
+  sort: "M7 4v16m-4-4 4 4 4-4M12 5h9m-9 5h7m-7 5h5",
+  fit: "M3 9V5a2 2 0 0 1 2-2h4m6 0h4a2 2 0 0 1 2 2v4M3 15v4a2 2 0 0 0 2 2h4m6 0h4a2 2 0 0 0 2-2v-4M14 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0",
+  focus: "M20 12a8 8 0 1 1-16 0 8 8 0 0 1 16 0M12 1v5m0 12v5M1 12h5m12 0h5M13 12a1 1 0 1 1-2 0 1 1 0 1 1 2 0",
+  condition: "M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0m-13 0 3 3 5-6",
+  exception: "M10.3 4.4a2 2 0 0 1 3.4 0l8 13.5a1.8 1.8 0 0 1-1.7 2.7H4a1.8 1.8 0 0 1-1.7-2.7ZM12 9v5m0 3h.01",
+  link: "m9 15 6-6m-5-2 3-3a5 5 0 0 1 7 7l-3 3M7 10l-3 3a5 5 0 0 0 7 7l3-3",
+  labels: "M4 8V4h16v4m-8-4v16m-4 0h8",
+  calendar: "M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2M7 3v5m10-5v5M3 11h18",
+  book: "M12 6C9 4 5 4 2 5v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-3-1-7-1-10 1zm0 0v14",
+  card: "M3 6h18v14H3zM7 10h9M7 14h6",
+  shield: "M12 2q4 3 9 3v6c0 5-4 9-9 11-5-2-9-6-9-11V5q5 0 9-3zm-4 10 3 3 5-6",
+  refresh: "M3 10a9 9 0 0 1 16-4l2 3m-6 0h6V3m0 11a9 9 0 0 1-16 4l-2-3m6 0H3v6",
+  backup: "M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5M12 3v12m-5-5 5 5 5-5",
+  restore: "M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5M12 15V3m-5 5 5-5 5 5",
+  lock: "M5 10h14v11H5zM8 10V7a4 4 0 1 1 8 0v3m-4 4v3",
+  layers: "m12 3 10 5-10 5L2 8zm-10 9 10 5 10-5M2 16l10 5 10-5",
+  activity: "M2 12h5l3-8 4 16 3-8h5",
+  copy: "M9 9h12v12H9zM5 15H3V3h12v2",
+  terminal: "m4 6 6 6-6 6m9 0h7",
+  star: "m12 3 2.9 5.8 6.5 1-4.7 4.6 1.1 6.5L12 18l-5.8 2.9 1.1-6.5-4.7-4.6 6.5-1z",
+  up: "m6 15 6-6 6 6",
+  clock: "M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0M12 7v5l4 2",
+};
+function icon(name, size = 18) {
+  const weight = name === "more" ? 3.4 : 1.65;
+  return `<svg class="ic" viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="${weight}" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="${paths[name] || paths.sparkle}"/></svg>`;
+}
+function brand(size = 32) {
+  return `<svg class="ic brandmark" width="${size}" height="${size}" viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="16" stroke="currentColor" opacity=".55"/><ellipse cx="24" cy="24" rx="23" ry="8.7" stroke="currentColor" stroke-width="1.6" transform="rotate(-35 24 24)"/><path d="M24 4Q26.5 21.5 43 24 26.5 26.5 24 44 21.5 26.5 5 24 21.5 21.5 24 4Z" fill="currentColor"/><circle cx="14" cy="11.5" r="2.2" fill="currentColor"/><circle cx="36" cy="35" r="1.65" fill="currentColor"/></svg>`;
+}

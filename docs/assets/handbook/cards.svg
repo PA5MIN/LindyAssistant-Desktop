@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 299" width="1000" height="299" role="img" aria-labelledby="cards-title cards-desc">
+<title id="cards-title">同一条记录两种查询</title>
+<desc id="cards-desc">默认查询没有正式条目，加入候选后返回一张卡片，卡片表示存在条件和例外。</desc>
+<g font-family="Arial, STHeiti, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1000" height="299" rx="8" fill="#f1f6f7"/>
+<rect x="21" y="18" width="464" height="263" rx="8" fill="#ffffff" stroke="#d4e1e4" stroke-width="1.6"/>
+<rect x="516" y="18" width="463" height="263" rx="8" fill="#102d43"/>
+<text x="46" y="61" font-size="27" font-weight="700" fill="#132d44" text-anchor="start">默认召回</text>
+<text x="46" y="100" font-size="21" font-weight="500" fill="#215895" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">recall --query "浇水"</text>
+<path d="M46 122L456 122" stroke="#d4e1e4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="170" font-size="24" font-weight="500" fill="#244359" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">"count": 0,</text>
+<text x="46" y="205" font-size="24" font-weight="500" fill="#244359" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">"items": []</text>
+<text x="46" y="256" font-size="23" font-weight="500" fill="#426275" text-anchor="start">正式分区中没有匹配项</text>
+<text x="540" y="61" font-size="27" font-weight="700" fill="#ffffff" text-anchor="start">卡片召回，包含候选</text>
+<text x="540" y="100" font-size="21" font-weight="500" fill="#a3f0d4" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">--cards --include-candidates</text>
+<path d="M540 122L947 122" stroke="#4b6778" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="540" y="165" font-size="21.8" font-weight="500" fill="#e4effa" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">"t": "浇水看干湿",  "r": 1,</text>
+<text x="540" y="204" font-size="22" font-weight="500" fill="#f9d099" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">"f": {"cond": 1, "exc": 1}</text>
+<text x="540" y="256" font-size="23" font-weight="600" fill="#a3f0d4" text-anchor="start">在 candidates 中，须展开例外</text>
+</g>
+</svg>

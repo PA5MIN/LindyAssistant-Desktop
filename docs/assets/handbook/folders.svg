@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 296" width="1000" height="296" role="img" aria-labelledby="folders-title folders-desc">
+<title id="folders-title">分开存放程序、笔记和练习成果</title>
+<desc id="folders-desc">项目目录中的启动器和园艺示例保持原样。练习文件夹由 store 数据、garden.zip 归档和 restored 恢复副本组成。</desc>
+<g font-family="Arial, STHeiti, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1000" height="296" rx="8" fill="#f1f6f7"/>
+<rect x="20" y="19" width="471" height="258" rx="9" fill="#ffffff" stroke="#d4e1e4" stroke-width="1.6"/>
+<rect x="510" y="19" width="470" height="258" rx="9" fill="#dcf2ea"/>
+<g transform="translate(43 38) scale(0.97)">
+<path d="M1 9V5H15L19 10H35V31H1ZM1 15H35" stroke="#215895" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="99" y="66" font-size="26" font-weight="700" fill="#215895" text-anchor="start">项目目录</text>
+<text x="453" y="66" font-size="21" font-weight="500" fill="#426275" text-anchor="end">原件只读</text>
+<g transform="translate(536 38) scale(0.97)">
+<path d="M1 9V5H15L19 10H35V31H1ZM1 15H35" stroke="#006b60" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="588" y="66" font-size="26" font-weight="700" fill="#006b60" text-anchor="start">练习目录</text>
+<text x="950" y="66" font-size="21" font-weight="500" fill="#006b60" text-anchor="end">仓库外</text>
+<text x="49" y="116" font-size="23" font-weight="600" fill="#132d44" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">&lt;PROJECT_ROOT&gt;/</text>
+<text x="538" y="116" font-size="23" font-weight="600" fill="#132d44" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">$HOME/LindyLab-01/</text>
+<path d="M62 133V240H85M62 153H85M62 196H85" stroke="#8caebc" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M551 133V240H574M551 153H574M551 196H574" stroke="#6da699" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="161" font-size="19.45" font-weight="400" fill="#244359" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">LindyAssistant/run_lindy.py</text>
+<text x="96" y="204" font-size="19.45" font-weight="400" fill="#244359" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">examples/demo_garden/graph/</text>
+<text x="96" y="247" font-size="19.45" font-weight="400" fill="#244359" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">examples/demo_garden/rules.json</text>
+<text x="586" y="161" font-size="22" font-weight="500" fill="#006b60" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">store/</text>
+<text x="808" y="161" font-size="22" font-weight="500" fill="#244359" text-anchor="start">练习库</text>
+<text x="586" y="204" font-size="22" font-weight="500" fill="#006b60" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">garden.zip</text>
+<text x="808" y="204" font-size="22" font-weight="500" fill="#244359" text-anchor="start">备份归档</text>
+<text x="586" y="247" font-size="22" font-weight="500" fill="#006b60" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">restored/</text>
+<text x="808" y="247" font-size="22" font-weight="500" fill="#244359" text-anchor="start">恢复副本</text>
+</g>
+</svg>

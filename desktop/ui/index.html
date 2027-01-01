@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hans" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; font-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'; frame-src 'none'">
+  <meta name="color-scheme" content="dark light">
+  <title>Lindy</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+  <script defer src="icons.js"></script>
+  <script defer src="atlas.js"></script>
+  <script defer src="views.js"></script>
+  <script defer src="pages.js"></script>
+  <script defer src="dialogs.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div id="shell" hidden>
+    <aside id="sidebar" aria-label="导航"></aside>
+    <div id="main">
+      <header id="toolbar"></header>
+      <div id="workspace">
+        <main id="view" tabindex="-1"></main>
+        <aside id="inspector" aria-label="记忆详情" hidden></aside>
+      </div>
+    </div>
+  </div>
+  <div id="loading" class="splash"><i class="spinner"></i><span>正在打开本机记忆库</span></div>
+  <dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+  <dialog id="recovery" aria-label="恢复未保存的修改"></dialog>
+  <div id="menu" role="menu" hidden></div>
+  <div id="toasts" role="status" aria-live="polite"></div>
+  <div id="privacy" class="splash" hidden></div>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 366" width="1000" height="366" role="img" aria-labelledby="evidence-title evidence-desc">
+<title id="evidence-title">一次浇水判断的证据</title>
+<desc id="evidence-desc">从《盆栽浇水指南》中分开抽取适用条件、经验和例外。若对象变成水培，应当重新查证。</desc>
+<g font-family="Arial, STHeiti, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1000" height="366" rx="8" fill="#f1f6f7"/>
+<rect x="23" y="22" width="440" height="256" rx="8" fill="#ffffff" stroke="#d4e1e4" stroke-width="1.6"/>
+<g transform="translate(49 44) scale(0.9)">
+<path d="M4 1H21L30 10V35H4ZM21 1V10H30M10 17H24M10 24H24M10 30H19" stroke="#006b60" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="100" y="71" font-size="28" font-weight="700" fill="#132d44" text-anchor="start">盆栽浇水指南</text>
+<path d="M50 91L435 91" stroke="#d4e1e4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="54" y="128" font-size="25" font-weight="400" fill="#244359" text-anchor="start">室内盆栽养护原则</text>
+<path d="M390 119L500 119" stroke="#215895" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="390" cy="119" r="4.1" fill="#215895"/>
+<circle cx="500" cy="119" r="4.1" fill="#215895"/>
+<text x="523" y="128" font-size="24" font-weight="700" fill="#215895" text-anchor="start">适用条件</text>
+<text x="646" y="128" font-size="24" font-weight="500" fill="#132d44" text-anchor="start">室内盆栽</text>
+<text x="54" y="185" font-size="25" font-weight="400" fill="#244359" text-anchor="start">浇水遵循“见干见湿”</text>
+<path d="M390 176L500 176" stroke="#006b60" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="390" cy="176" r="4.1" fill="#006b60"/>
+<circle cx="500" cy="176" r="4.1" fill="#006b60"/>
+<text x="523" y="185" font-size="24" font-weight="700" fill="#006b60" text-anchor="start">判断</text>
+<text x="646" y="185" font-size="24" font-weight="500" fill="#132d44" text-anchor="start">按干湿决定，不按固定天数</text>
+<text x="54" y="242" font-size="25" font-weight="400" fill="#244359" text-anchor="start">喜湿蕨类与水培植物…</text>
+<path d="M390 233L500 233" stroke="#985316" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="390" cy="233" r="4.1" fill="#985316"/>
+<circle cx="500" cy="233" r="4.1" fill="#985316"/>
+<text x="523" y="242" font-size="24" font-weight="700" fill="#985316" text-anchor="start">例外</text>
+<text x="646" y="242" font-size="24" font-weight="500" fill="#132d44" text-anchor="start">需单独维持湿度</text>
+<rect x="23" y="296" width="954" height="53" rx="5" fill="#ffeed3"/>
+<g transform="translate(47 306) scale(0.84)">
+<path d="M1 15A14 14 0 1 0 29 15A14 14 0 1 0 1 15M25 25L35 35" stroke="#985316" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="96" y="332" font-size="25" font-weight="700" fill="#985316" text-anchor="start">换成水培时，先核对例外。现有记录没有给出固定浇水间隔。</text>
+</g>
+</svg>

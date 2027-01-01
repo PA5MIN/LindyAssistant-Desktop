@@ -1,0 +1,88 @@
+# Learning, Multi-Evidence & Multimodal Distillation Guide (Load on Demand)
+
+> Load this file **only** when learning new notes, distilling long-term knowledge, analyzing images, reviewing knowledge quality, or handing off deep research. Skip for simple lookups.  
+> Chinese counterpart: [LEARNING_GUIDE.zh-CN.md](LEARNING_GUIDE.zh-CN.md) — **load only one language per session**.  
+> All examples use fictional generic scenarios (gardening, baking, software ops).  
+> **Section Jump Index (read only the section you need)**: `§1` Layers · `§2` Distillation · `§3` Evolution · `§4` Evidence & Locking · `§5` Images · `§6` Recall & Cues · `§7` Progressive 10-Step Workflow · `§8` Active Dialogue Memory · `§9` Graph Heuristics · `§10` Checkpoints & Limits · `§11` Multi-Format Relation Index.
+
+## 1. Naming Disambiguation: Storage Layers vs Knowledge Layers
+
+- **Storage layers (internal terms)**: `L1` = topic map Markdown (`L1-*.md`); `L2` = SQLite knowledge items & derived views (`knowledge_items` / `L2-*.md`).
+- **Content layers (CLI `--layer`)**:
+  - `map`: overall framework, priorities, term relationships, entry point for new agents.
+  - `judgment`: standalone reusable decision rule or analytical method (core long-term asset).
+  - `case`: specific situation, reasoning, outcome/feedback, conflicts, abandoned options, and exceptions.
+- **Recall layers (L0–L3)**: `L0` (`recall --catalog`, existence hint only — never cite as fact) → `L1` (`recall --cards --include-candidates`, no truncated body, includes `r` and `f.*` flags) → `L2` (`recall --compact --include-candidates --id ...`, same scope as L1) → `L3` (authorized `read`/image verification).
+
+## 2. Independent Knowledge Unit Rules
+
+Capture elements actually supported by the source (**never invent missing fields**):
+- **Core claim**: crisp standalone conclusion (preserve negations and logical direction verbatim).
+- **Mechanism / rationale**: why this holds and what signals it relies on.
+- **Trigger context**: when this item should be recalled.
+- **Conditions (`--conditions`)**: prerequisites where it applies.
+- **Exceptions (`--exceptions`)**: counterexamples, boundaries, or flips that invalidate it.
+- **Tradeoffs & implications**: impact on judgment, risk, or action.
+- **Source & unverified scope**: exact page, real block UUID (if present), unread images/unexpanded refs.
+
+**Splitting discipline**:
+- No fixed item count per note (0, 1, or many).
+- Never over-compress multiple independently retrievable principles into one bloated entry; never split a judgment away from its required conditions or exceptions.
+- Distinguish index/directory pages, tag aggregation pages, empty links, missing/not-found pages, and unauthorized (`catalog_only`) pages — do not treat them as equivalent evidence gaps.
+- Prioritize scarce high-value insight: conflicting tradeoffs, why a plausible option was rejected, mistakes/corrections, and personal review workflows.
+
+## 3. Experience & Historical Evolution
+
+Preserve practice status without flattening time:
+- In active use / previously used / experimental / reducing weight / abandoned / read-only theory.
+- Never turn "studied once" into "actively used", historical views into current principles, subjective self-assessments into empirical data, or anecdotal thresholds into statistical truth.
+- When views conflict, preserve both viewpoints and their temporal context rather than smoothing contradictions away.
+
+## 4. Attribution, Multi-Evidence & Revision Discipline
+
+Distinguish: (1) user-approved principle / manual correction, (2) personal experience, (3) external theory/quote, (4) faithful AI distillation, (5) cross-note AI synthesis (keep as `candidate` or `ai_inference`), (6) unverified hypothesis.
+
+- Verify `--source-block-id` genuinely supports the claim; leave blank when no UUID exists (**never fabricate UUIDs**).
+- Use `--evidence-file` / `--evidence-json` for multi-block or multi-page supporting evidence (`supporting` / `condition` / `exception` / `case`). Same underlying source across formats counts as **1 original evidence**, not multiple independent cases.
+- **Revisions**: always read the latest record via `recall --include-candidates --id <ID>` first, then pass the **full 36-char UUID** and **`--expected-rev <N>`**. Omitted fields are preserved; pass `"[]"` to clear explicitly.
+
+## 5. Multimodal Image Learning
+
+1. Separate four layers: (a) directly observed pixels, (b) in-image labels/arrows/strikethroughs, (c) user's prose, (d) AI interpretation.
+2. Verify arrow targets and comparison pairs; distinguish before/after states and local vs overall comparisons.
+3. Preserve struck-through/revised judgments and conflicts (`discrepancy_text_vs_image`); never invent unreadable text or object counts.
+4. Bind learned images via `image-hash --page <PAGE> --path <TARGET>` + `--image-evidence-json`/`--image-evidence-file`. SHA-256 proves file identity only, **not** visual understanding.
+
+## 6. Sparse Retrieval Cues & Cross-Agent Handoff
+
+- Add sparse cues (`alias`, `phenomenon_cue`, `confusable`) selectively — zero cues are fine for straightforward notes.
+- Keep `phenomenon_cue` concise and domain-anchored (avoid filler-heavy full questions). `confusable` is **never** used for positive expansion (only shown as `cf` under `--explain`).
+- Substantive parent revisions mark active cues `stale` and return `stale_cues`; review with `cue-list --include-stale` and refresh via `cue-set`.
+- **Handoff order**: `status` → `resume --mode daily` (note `state_token`) → `task-list`/`task-show` → targeted `recall --compact --include-candidates`. Never promote candidates solely because two agents agree.
+- Check `budget.omission_reason` on every bounded recall; never treat a capped response as the whole library.
+
+## 7. Incremental Checks & Progressive Graph Learning
+
+- `status`, `doctor`, `graph-list`, `rules-show`, `task-list`, `task-show`, `recall`, and `resume` read saved SQLite state only (no disk scan). `scan` checks disk metadata (not zero-write); `--force-recheck` re-hashes text; `--recheck-images` re-hashes tracked images.
+- When learning: start from 1–3 `core` pages → expand via `discover` within the authorized scope (planning reading order autonomously without re-asking every few pages; seek explicit approval only for *new* pages/images outside scope) → target uncovered evidence, linked notes, images, conditions, and counterexamples instead of mechanically re-reading unchanged learned texts → save distilled units + real checkpoint updates (`--completed`/`--pending` = **real page names only**; put open questions & proposed next batch in `--open-questions`!).
+- **User-facing reporting**: lead naturally with what was learned, key discoveries, and open risks/conflicts. Do **not** dump internal IDs, raw CLI commands, DB field names, or mechanical audit checklists by default — provide them only when asked or when surfacing a real abnormal invalidation, permission issue, or data risk.
+
+## 8. Native Dialogue Memory (`--dialogue-source`)
+
+- Save high-value preferences, decisions, reusable rules, failures, and explicit corrections via `ingest --dialogue-source --dialogue-basis <user_statement|user_approved|ai_inference|joint_conclusion>`.
+- Never save verbatim transcripts, fleeting moods, secrets, or note-derived global summaries as detached dialogue items.
+- Retract via `retract --id <FULL_ID> --expected-rev <N> --reason ...`. Never silently recreate retracted memories.
+
+## 9. Structural Relations vs Unbuilt Edges & Semantic Caveats
+
+- `rel` (L2) and `f.corr`/`f.sup_by`/`f.ss` (L1) cover **4 deterministic permission-filtered structural relations**: `manual_correction`, `superseded_by`, `same_source_non_independent`, `supersedes`. A dedicated **cross-item independent decisive counterexample relation** is **not yet implemented** — still verify `exceptions`, `confusable`, and peer cases.
+- **Semantic similarity ≠ logical agreement**: `bge-m3` scores negated opposites highly (~0.73). Semantic retrieval only finds candidates; always verify exact negations, conditions, exceptions, and manual corrections.
+- Derived vector indexes auto-sync incrementally before `recall --cards --semantic auto|on` (zero model load when fresh; batched at 16 items/call on large imports while keeping FTS5 available).
+
+## 10. Multi-Format Vaults, Relation Index & Honest Coverage (`v0.5.0`)
+
+- **Local rebuildable index (zero LLM / zero BGE-M3)**: `index-build` maintains `<cache_root>/relations_<graph_id>.sqlite` across Logseq file-based graphs, Tine vaults, Obsidian vaults (v1.9+ YAML `aliases`/`tags`), generic Markdown, and mixed folders (Logseq DB-only `db.sqlite` graphs are explicitly unsupported).
+- **Index permission tiers** (explicit one-time user choice; `exclude` always wins): `catalog` (default, filenames only) → `metadata` (header/frontmatter only) → `structure` (local stream for links/tags/blocks/attachments; snippets never returned for `catalog_only`).
+- **Before declaring a link missing or a page empty**: run `index-query --target <NAME>` to inspect alias declarations, transitive alias groups, empty/stub coexistence, ambiguity, tag-linked blocks, backlinks, and embeds. Never merge page identities, knowledge, or permissions solely because two pages share an alias.
+- **Discovery & context**: use `--tag <TAG> [--include-children]` for nested tags/tag hubs, `--mentions <TERM>` for on-demand unlinked mentions (never treated as explicit links or evidence), `--insights` for orphans/journal-only/link-rich stubs/unresolved refs, and `--context --page <P> [--line N|--block-id ID]` for heading path, parent chain, children, struck-through flags, and attachment statuses (`located`/`missing`/`external`).
+- **Honest coverage reporting**: distinguish link occurrences, deduplicated real pages, alias resolutions, ambiguities, tag-linked blocks, backlinks, indexed, authorized, read, expanded, images unread vs visually verified, distilled candidates, and verified formal items. Never claim "mastered X%" from page counts or index size.

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 288" width="1000" height="288" role="img" aria-labelledby="handoff-title handoff-desc">
+<title id="handoff-title">新会话怎样读接续包</title>
+<desc id="handoff-desc">env 核实环境，resume 查看知识概览，active_task 检查任务和下一步，key_items 找到与查询相关的候选。</desc>
+<g font-family="Arial, STHeiti, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1000" height="288" rx="8" fill="#f1f6f7"/>
+<rect x="23" y="20" width="258" height="248" rx="7" fill="#102d43"/>
+<g transform="translate(52 50) scale(1.1)">
+<path d="M1 4H35V32H1ZM1 11H35M7 17L13 22L7 27M18 27H28" stroke="#a3f0d4" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="52" y="137" font-size="32" font-weight="600" fill="#ffffff" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">resume</text>
+<text x="52" y="182" font-size="21" font-weight="500" fill="#a3f0d4" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">--with-handoff</text>
+<text x="52" y="223" font-size="21" font-weight="500" fill="#a3f0d4" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">--query "浇水"</text>
+<path d="M281 144H321M321 48V240" stroke="#67a497" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M321 48L350 48" stroke="#67a497" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="321" cy="48" r="5" fill="#006b60"/>
+<text x="365" y="55" font-size="23" font-weight="600" fill="#006b60" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">env</text>
+<text x="559" y="56" font-size="23" font-weight="700" fill="#132d44" text-anchor="start">核对环境</text>
+<text x="759" y="56" font-size="22" font-weight="400" fill="#426275" text-anchor="start">custom · 已绑定</text>
+<path d="M366 81L966 81" stroke="#d4e1e4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M321 112L350 112" stroke="#67a497" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="321" cy="112" r="5" fill="#006b60"/>
+<text x="365" y="119" font-size="23" font-weight="600" fill="#006b60" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">resume</text>
+<text x="559" y="120" font-size="23" font-weight="700" fill="#132d44" text-anchor="start">检查概览</text>
+<text x="759" y="120" font-size="22" font-weight="400" fill="#426275" text-anchor="start">园艺 · 1 条候选</text>
+<path d="M366 145L966 145" stroke="#d4e1e4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M321 176L350 176" stroke="#67a497" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="321" cy="176" r="5" fill="#006b60"/>
+<text x="365" y="183" font-size="23" font-weight="600" fill="#006b60" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">active_task</text>
+<text x="559" y="184" font-size="23" font-weight="700" fill="#132d44" text-anchor="start">接上任务</text>
+<text x="759" y="184" font-size="22" font-weight="400" fill="#426275" text-anchor="start">garden-01</text>
+<path d="M366 209L966 209" stroke="#d4e1e4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M321 240L350 240" stroke="#67a497" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="321" cy="240" r="5" fill="#006b60"/>
+<text x="365" y="247" font-size="23" font-weight="600" fill="#006b60" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">key_items</text>
+<text x="559" y="248" font-size="23" font-weight="700" fill="#132d44" text-anchor="start">查看相关记录</text>
+<text x="759" y="248" font-size="22" font-weight="400" fill="#426275" text-anchor="start">浇水看干湿</text>
+</g>
+</svg>

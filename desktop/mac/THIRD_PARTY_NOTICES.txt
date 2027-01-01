@@ -1,0 +1,22 @@
+Lindy for macOS
+
+Lindy uses the GNU General Public License version 3 only. The complete license
+is in Licenses/GPL-3.0.txt. The repository's asset notices are in
+Licenses/THIRD_PARTY_NOTICES.md.
+
+The application ships a private copy of CPython 3.12.16 for Apple Silicon.
+It comes from Astral's python-build-standalone release of 15 December 2026.
+The packaged subset omits the package installer, development tools, Tk and
+test modules. The interpreter and extension modules use local ad hoc signatures.
+The Python license is in python/lib/python3.12/LICENSE.txt. The upstream build
+and dependency notices are in Licenses/Python.
+
+https://github.com/astral-sh/python-build-standalone/releases/tag/20261215
+https://github.com/python/cpython/tree/v3.12.16
+
+To rebuild the application, copy Source to an empty directory. Copy
+lindy_assistant to its root, ui and bridge.py into desktop, and the two
+Lindy license files into the root as LICENSE and THIRD_PARTY_NOTICES.md.
+Run python3 scripts/build_macos.py on an Apple Silicon Mac with the Xcode
+Command Line Tools and Python 3.10 or later. The script checks the downloaded
+archives against the recorded SHA-256 digests.

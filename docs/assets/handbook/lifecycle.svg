@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 358" width="1000" height="358" role="img" aria-labelledby="lifecycle-title lifecycle-desc">
+<title id="lifecycle-title">记录种类与可用状态</title>
+<desc id="lifecycle-desc">候选知识、正式知识和受保护的人工纠正分开标记。来源过期、权限撤销与主动撤回有不同处理方式。</desc>
+<g font-family="Arial, STHeiti, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1000" height="358" rx="8" fill="#f1f6f7"/>
+<text x="30" y="45" font-size="25" font-weight="700" fill="#132d44" text-anchor="start">保存时</text>
+<path d="M135 36L966 36" stroke="#d4e1e4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="28" y="65" width="303" height="130" rx="7" fill="#e5eefb"/>
+<g transform="translate(46 80) scale(0.82)">
+<path d="M2 2L19 2L34 17L17 34L2 19ZM7 10A3 3 0 1 0 13 10A3 3 0 1 0 7 10" stroke="#215895" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="93" y="105" font-size="26" font-weight="700" fill="#215895" text-anchor="start">候选知识</text>
+<text x="48" y="143" font-size="21" font-weight="600" fill="#215895" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">candidate</text>
+<text x="48" y="176" font-size="22" font-weight="400" fill="#132d44" text-anchor="start">等待确认</text>
+<rect x="348" y="65" width="303" height="130" rx="7" fill="#dcf2ea"/>
+<g transform="translate(366 80) scale(0.82)">
+<path d="M2 18A16 16 0 1 0 34 18A16 16 0 1 0 2 18M10 18L16 24L27 12" stroke="#006b60" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="413" y="105" font-size="26" font-weight="700" fill="#006b60" text-anchor="start">正式知识</text>
+<text x="368" y="143" font-size="21" font-weight="600" fill="#006b60" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">active</text>
+<text x="368" y="176" font-size="22" font-weight="400" fill="#132d44" text-anchor="start">核对条件后复用</text>
+<rect x="668" y="65" width="303" height="130" rx="7" fill="#ffeed3"/>
+<g transform="translate(686 80) scale(0.82)">
+<path d="M2 34L5 23L25 3Q28 0 31 4L33 6Q36 9 33 12L13 32ZM5 23L13 32M21 8L29 16" stroke="#985316" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="733" y="105" font-size="26" font-weight="700" fill="#985316" text-anchor="start">人工纠正</text>
+<text x="688" y="143" font-size="21" font-weight="600" fill="#985316" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">manual_correction</text>
+<text x="688" y="176" font-size="22" font-weight="400" fill="#132d44" text-anchor="start">用户明确纠正，受保护</text>
+<text x="30" y="240" font-size="25" font-weight="700" fill="#132d44" text-anchor="start">后续事件</text>
+<path d="M160 232L966 232" stroke="#d4e1e4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33 268L33 330" stroke="#426275" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="53" y="285" font-size="24" font-weight="700" fill="#132d44" text-anchor="start">来源变化</text>
+<text x="53" y="324" font-size="22" font-weight="400" fill="#244359" text-anchor="start">暂停复用，重新核对</text>
+<path d="M353 268L353 330" stroke="#426275" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="373" y="285" font-size="24" font-weight="700" fill="#132d44" text-anchor="start">撤销权限</text>
+<text x="373" y="324" font-size="22" font-weight="400" fill="#244359" text-anchor="start">隔离受影响的条目</text>
+<path d="M673 268L673 330" stroke="#844049" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="693" y="285" font-size="24" font-weight="700" fill="#132d44" text-anchor="start">主动撤回</text>
+<text x="693" y="324" font-size="22" font-weight="400" fill="#244359" text-anchor="start">隐藏条目，保留审计行</text>
+</g>
+</svg>

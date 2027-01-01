@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 287" width="1000" height="287" role="img" aria-labelledby="demo-title demo-desc">
+<title id="demo-title">中文演示验收结果</title>
+<desc id="demo-desc">JSON 节选。共九步，九步通过，召回一条候选，临时目录清理成功。</desc>
+<g font-family="Arial, STHeiti, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1000" height="287" rx="8" fill="#f1f6f7"/>
+<rect x="0" y="0" width="538" height="287" rx="8" fill="#102d43"/>
+<rect x="0" y="0" width="538" height="54" rx="8" fill="#1b3b52"/>
+<rect x="0" y="44" width="538" height="10" rx="0" fill="#1b3b52"/>
+<g transform="translate(23 12) scale(0.8)">
+<path d="M1 4H35V32H1ZM1 11H35M7 17L13 22L7 27M18 27H28" stroke="#a4e5d7" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="70" y="36" font-size="21" font-weight="500" fill="#edf7f7" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">scripts/demo.py  ·  JSON</text>
+<text x="32" y="104" font-size="23" font-weight="500" fill="#a3f0d4" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">"passed_steps": 9,</text>
+<path d="M453 96L571 96" stroke="#54ac9b" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="453" cy="96" r="4.1" fill="#54ac9b"/>
+<circle cx="571" cy="96" r="4.1" fill="#54ac9b"/>
+<text x="598" y="97" font-size="25" font-weight="700" fill="#132d44" text-anchor="start">流程通过</text>
+<text x="598" y="125" font-size="21.5" font-weight="400" fill="#426275" text-anchor="start">对照 total_steps 的 9 步</text>
+<text x="32" y="176" font-size="23" font-weight="500" fill="#a3f0d4" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">"recalled_candidates": 1,</text>
+<path d="M453 168L571 168" stroke="#54ac9b" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="453" cy="168" r="4.1" fill="#54ac9b"/>
+<circle cx="571" cy="168" r="4.1" fill="#54ac9b"/>
+<text x="598" y="169" font-size="25" font-weight="700" fill="#132d44" text-anchor="start">新进程读回候选</text>
+<text x="598" y="197" font-size="21.5" font-weight="400" fill="#426275" text-anchor="start">记录可跨进程查询</text>
+<text x="32" y="248" font-size="23" font-weight="500" fill="#a3f0d4" text-anchor="start" font-family="Menlo, Consolas, monospace, STHeiti, Microsoft YaHei">"temp_dir_cleaned": true</text>
+<path d="M453 240L571 240" stroke="#54ac9b" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="453" cy="240" r="4.1" fill="#54ac9b"/>
+<circle cx="571" cy="240" r="4.1" fill="#54ac9b"/>
+<text x="598" y="241" font-size="25" font-weight="700" fill="#132d44" text-anchor="start">临时目录已清理</text>
+<text x="598" y="269" font-size="21.5" font-weight="400" fill="#426275" text-anchor="start">另建练习库才能继续使用</text>
+</g>
+</svg>
