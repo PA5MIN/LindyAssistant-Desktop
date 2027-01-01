@@ -4,6 +4,8 @@
 
 # 林迪助手桌面版 · Lindy Assistant Desktop
 
+> 林迪助手桌面版基于 [EllisMorrow](https://github.com/EllisMorrow) 开源的 [Lindy Assistant](https://github.com/EllisMorrow/LindyAssistant) 开发，由 [PA5MIN](https://github.com/PA5MIN) 独立维护。
+
 在本机整理记忆，沿着星图回看原文，把需要确认的内容留在审核列表里。可以按记忆库授权支持 MCP 的 Agent，随时撤销访问。
 
 **[1.0.0 预览版 2 · 下载与校验](https://github.com/PA5MIN/LindyAssistant-Desktop/releases/tag/desktop-v1.0.0-preview.2)**　两端均内置 Python，界面为简体中文。
@@ -17,7 +19,13 @@ macOS 采用临时签名，未经 Apple 公证。Windows 版未签名，桌面�
 
 ![虚构示例库的记忆星图](docs/assets/desktop/atlas.png)
 
-基于 [Lindy Assistant](https://github.com/EllisMorrow/LindyAssistant) 开发，沿用 [GPL-3.0-only](LICENSE) 许可证。请参阅[第三方署名](THIRD_PARTY_NOTICES.md)。本仓库的 [Actions 模板](.github/workflow-templates) 默认未启用。
+## 项目来源与致谢
+
+感谢 [EllisMorrow](https://github.com/EllisMorrow) 开源 [Lindy Assistant](https://github.com/EllisMorrow/LindyAssistant)。桌面版沿用上游 [v0.7.1 的代码（`05674d9`）](https://github.com/EllisMorrow/LindyAssistant/commit/05674d9d0d9b2a302de8c8df0a3c110ba20319bd)，包括 AI Skill、命令行工具，以及负责知识存储、检索和权限管理的 Python 核心。
+
+在此基础上，[PA5MIN](https://github.com/PA5MIN) 为 macOS 和 Windows 增加了桌面界面、交互式记忆星图、候选记忆审核和按库授权的本地 MCP 服务。
+
+桌面版沿用 [GPL-3.0-only](LICENSE) 许可证。原项目版权和资源署名见[版权与第三方声明](THIRD_PARTY_NOTICES.md)。
 
 [图解手册](docs/ILLUSTRATED-MANUAL.zh-CN.md) · [快速开始](#快速开始) · [开发交接](docs/DEVELOPER-HANDOFF.zh-CN.md) · [隐私与安全](docs/PRIVACY-AND-SECURITY.zh-CN.md)
 
@@ -28,6 +36,8 @@ macOS 采用临时签名，未经 Apple 公证。Windows 版未签名，桌面�
 ## macOS 桌面版
 
 [桌面版指南](docs/DESKTOP.zh-CN.md)介绍记忆星图、时间线、候选复核和按库授权的 MCP 连接。支持 Apple 芯片，部署目标 macOS 14 起。应用内置 Python，首次打开的是虚构示例库。用源码构建时，在已安装 Xcode Command Line Tools 的 Mac 上运行 `python3 scripts/build_macos.py`。本机构建采用临时签名，未经 Apple 公证。
+
+本仓库的 [Actions 模板](.github/workflow-templates) 默认未启用。
 
 ## 快速开始
 

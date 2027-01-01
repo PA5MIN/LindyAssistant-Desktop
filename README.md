@@ -4,6 +4,8 @@
 
 # Lindy Assistant Desktop
 
+> Lindy Assistant Desktop is based on [Lindy Assistant](https://github.com/EllisMorrow/LindyAssistant), an open-source project by [EllisMorrow](https://github.com/EllisMorrow). [PA5MIN](https://github.com/PA5MIN) maintains this desktop edition independently.
+
 Explore your memories on a local map, check the original notes and review proposed changes. Grant an MCP client access to one library at a time and revoke it whenever you choose.
 
 **[1.0.0 Preview 2 · Downloads and checksums](https://github.com/PA5MIN/LindyAssistant-Desktop/releases/tag/desktop-v1.0.0-preview.2)** · Both packages include Python and a Simplified Chinese interface.
@@ -17,7 +19,13 @@ The Mac build is ad hoc signed and unnotarized. The unsigned Windows preview sti
 
 ![Memory map of the sample library](docs/assets/desktop/atlas.png)
 
-Based on [Lindy Assistant](https://github.com/EllisMorrow/LindyAssistant) and distributed under [GPL-3.0-only](LICENSE). See [third-party notices](THIRD_PARTY_NOTICES.md). The [Actions templates](.github/workflow-templates) are inactive in this repository.
+## Project origins and acknowledgments
+
+Thank you to [EllisMorrow](https://github.com/EllisMorrow) for open-sourcing [Lindy Assistant](https://github.com/EllisMorrow/LindyAssistant). The desktop edition builds on [v0.7.1 at commit `05674d9`](https://github.com/EllisMorrow/LindyAssistant/commit/05674d9d0d9b2a302de8c8df0a3c110ba20319bd), including the AI Skill, command-line tools and Python core for storage, retrieval and permissions.
+
+[PA5MIN](https://github.com/PA5MIN) added the macOS and Windows interfaces, interactive memory map, candidate review inbox and local MCP server with per-library permissions.
+
+This edition retains the [GPL-3.0-only license](LICENSE). See [copyright and third-party notices](THIRD_PARTY_NOTICES.md) for the original credits and asset attribution.
 
 [Illustrated manual](docs/ILLUSTRATED-MANUAL.md) · [Quick start](#quick-start) · [Developer handoff](docs/DEVELOPER-HANDOFF.md) · [Privacy and security](docs/PRIVACY-AND-SECURITY.md)
 
@@ -28,6 +36,8 @@ The [portable Windows 10/11 x64 preview](docs/WINDOWS.md) bundles Python and Ele
 ## Lindy for macOS
 
 The [desktop guide](docs/DESKTOP.md) covers a local Apple Silicon build for macOS 14+, with an interactive memory map, timeline, human review inbox and per-library MCP grants. The app includes Python and opens a fictional sample library first. For the source build, run `python3 scripts/build_macos.py` on a Mac with Xcode Command Line Tools. The local build is ad hoc signed and unnotarized.
+
+The [Actions templates](.github/workflow-templates) are inactive in this repository.
 
 ## Quick Start
 

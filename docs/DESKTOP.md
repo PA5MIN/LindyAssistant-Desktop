@@ -2,6 +2,8 @@
 
 # Lindy Desktop for macOS
 
+> Lindy Assistant Desktop is based on [Lindy Assistant](https://github.com/EllisMorrow/LindyAssistant), an open-source project by [EllisMorrow](https://github.com/EllisMorrow). [PA5MIN](https://github.com/PA5MIN) maintains this desktop edition independently. [Project origins and acknowledgments](../README.md#project-origins-and-acknowledgments)
+
 See also the [Windows x64 preview](WINDOWS.md).
 
 **Version 1.0.0 · Apple Silicon · macOS 14 deployment target · Simplified Chinese interface**

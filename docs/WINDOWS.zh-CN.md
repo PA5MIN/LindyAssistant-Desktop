@@ -2,6 +2,8 @@
 
 # Lindy 桌面版 · Windows
 
+> 林迪助手桌面版基于 [EllisMorrow](https://github.com/EllisMorrow) 开源的 [Lindy Assistant](https://github.com/EllisMorrow/LindyAssistant) 开发，由 [PA5MIN](https://github.com/PA5MIN) 独立维护。 [项目来源与致谢](../README.zh-CN.md#项目来源与致谢)
+
 **1.0.0 · Windows 10/11 x64 便携预览版 · 简体中文界面**
 
 ![示例库中的记忆星图、搜索入口与详情](assets/desktop/windows.png)

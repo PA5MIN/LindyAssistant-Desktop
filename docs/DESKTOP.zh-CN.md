@@ -2,6 +2,8 @@
 
 # Lindy 桌面版 · macOS
 
+> 林迪助手桌面版基于 [EllisMorrow](https://github.com/EllisMorrow) 开源的 [Lindy Assistant](https://github.com/EllisMorrow/LindyAssistant) 开发，由 [PA5MIN](https://github.com/PA5MIN) 独立维护。 [项目来源与致谢](../README.zh-CN.md#项目来源与致谢)
+
 另见 [Windows x64 便携预览版](WINDOWS.zh-CN.md)。
 
 **版本 1.0.0 · Apple 芯片 · 最低部署目标 macOS 14 · 简体中文界面**

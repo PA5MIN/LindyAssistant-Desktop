@@ -19,8 +19,8 @@
 | LindyAssistant/run_lindy.py | 533 | 5d14e8502691223a |
 | PROGRESS.md | 3451 | 0d5b92d2574b9d0a |
 | PROJECT_CHARTER.md | 7954 | 9e77b80963ac004b |
-| README.md | 18029 | 26eb7e5e149620db |
-| README.zh-CN.md | 17611 | c7f782c1129754e2 |
+| README.md | 18901 | d03e69dd969ab177 |
+| README.zh-CN.md | 18385 | df25eea8ee483aac |
 | SECURITY.md | 1779 | b3889c500d0d9615 |
 | THIRD_PARTY_NOTICES.md | 2773 | 60ea3523a9065cfd |
 | config.example.json | 298 | 9764181915cc39d2 |
@@ -72,8 +72,8 @@
 | docs/CLI-REFERENCE.zh-CN.md | 32863 | 61f023e1b7d7734c |
 | docs/DATA-FLOW.md | 21213 | 712c65acd4650aa2 |
 | docs/DATA-FLOW.zh-CN.md | 20149 | 5fadca2f5bc3f511 |
-| docs/DESKTOP.md | 14349 | 38bd50247fb69ce8 |
-| docs/DESKTOP.zh-CN.md | 13521 | d5fd16a5b52caa12 |
+| docs/DESKTOP.md | 14697 | 25649a1ea164b9c1 |
+| docs/DESKTOP.zh-CN.md | 13804 | 990761b3f961bad5 |
 | docs/DEVELOPER-HANDOFF.md | 17015 | 36d53d4dfebb60e0 |
 | docs/DEVELOPER-HANDOFF.zh-CN.md | 16827 | e328ec6e7f7f18ab |
 | docs/DEVELOPMENT-HISTORY.md | 14870 | 79afb5cf5e84ed2a |
@@ -117,8 +117,8 @@
 | docs/TROUBLESHOOTING.zh-CN.md | 6421 | 32674a084d0e650c |
 | docs/USER-GUIDE.md | 15180 | 54fef826698ffe3e |
 | docs/USER-GUIDE.zh-CN.md | 20295 | ec621df71b5ca65e |
-| docs/WINDOWS.md | 5600 | 0767ed6459562266 |
-| docs/WINDOWS.zh-CN.md | 5518 | 89c24133284c2d1c |
+| docs/WINDOWS.md | 5948 | ac2fc3e0c14e946f |
+| docs/WINDOWS.zh-CN.md | 5801 | 24cdbf001779d2bf |
 | docs/assets/banner.jpg | 239087 | 7888c3626af45e85 |
 | docs/assets/case-en.jpg | 169653 | 5640aa7a3c5e9a78 |
 | docs/assets/case-zh-CN.jpg | 177864 | f3dfd6e3746655e6 |

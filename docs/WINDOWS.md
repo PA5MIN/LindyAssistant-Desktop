@@ -2,6 +2,8 @@
 
 # Lindy Desktop for Windows
 
+> Lindy Assistant Desktop is based on [Lindy Assistant](https://github.com/EllisMorrow/LindyAssistant), an open-source project by [EllisMorrow](https://github.com/EllisMorrow). [PA5MIN](https://github.com/PA5MIN) maintains this desktop edition independently. [Project origins and acknowledgments](../README.md#project-origins-and-acknowledgments)
+
 **1.0.0 · Portable preview for Windows 10/11 x64 · Simplified Chinese interface**
 
 ![Sample memory atlas, search and inspector](assets/desktop/windows.png)
